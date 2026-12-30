@@ -1,0 +1,12 @@
+.DS_Store
+.env*
+.vercel/
+__pycache__/
+*.pyc
+.venv/
+*.zip
+*.pdf
+*.log
+
+# Course data stays in the private submission copy
+ml/Student_Helpdesk_Tickets.csv
